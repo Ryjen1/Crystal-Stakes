@@ -1,3 +1,0 @@
-module.exports=[52436,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(12314);a.n(d("[project]/Desktop/Web3bridge-Web3-Cohort-XIII/onsite-program/submissions/Maryjane/week-10/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},81163,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(12314);a.n(d("[project]/Desktop/Web3bridge-Web3-Cohort-XIII/onsite-program/submissions/Maryjane/week-10/node_modules/next/dist/client/components/builtin/global-error.js"))},75525,a=>{"use strict";a.i(52436);var b=a.i(81163);a.n(b)}];
-
-//# sourceMappingURL=92eb0_next_dist_client_components_builtin_global-error_5aed7d9e.js.map
